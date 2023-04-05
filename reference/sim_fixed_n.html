@@ -161,47 +161,47 @@ If multiple Fleming-Harrington tests are specified in <code>rg</code>, then colu
 <span class="r-in"><span><span class="co"># Show output structure</span></span></span>
 <span class="r-in"><span><span class="fu">sim_fixed_n</span><span class="op">(</span>nsim <span class="op">=</span> <span class="fl">3</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    Events       lnhr          Z                              cut Duration Sim</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1     109 -0.1101737 -0.5746602                 Planned duration 30.00000   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2     350 -0.2174780 -2.0304829                  Targeted events 67.56752   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3     360 -0.2409778 -2.2814852                Minimum follow-up 69.96825   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4     350 -0.2174780 -2.0304829 Max(planned duration, event cut) 67.56752   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5     360 -0.2409778 -2.2814852    Max(min follow-up, event cut) 69.96825   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6      94 -0.6146046 -2.9430036                 Planned duration 30.00000   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7     350 -0.4837880 -4.4698741                  Targeted events 69.44487   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8     372 -0.4622707 -4.3973326                Minimum follow-up 73.21402   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9     350 -0.4837880 -4.4698741 Max(planned duration, event cut) 69.44487   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10    372 -0.4622707 -4.3973326    Max(min follow-up, event cut) 73.21402   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 11     80 -0.1760310 -0.7849615                 Planned duration 30.00000   3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 12    350 -0.3909632 -3.6243231                  Targeted events 71.64550   3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 13    371 -0.3617029 -3.4538047                Minimum follow-up 78.85569   3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 14    350 -0.3909632 -3.6243231 Max(planned duration, event cut) 71.64550   3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 15    371 -0.3617029 -3.4538047    Max(min follow-up, event cut) 78.85569   3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1      92 -0.3193598 -1.5193884                 Planned duration 30.00000   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2     350 -0.3997798 -3.7197280                  Targeted events 72.66176   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3     361 -0.4047324 -3.8262769                Minimum follow-up 74.72114   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4     350 -0.3997798 -3.7197280 Max(planned duration, event cut) 72.66176   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5     361 -0.4047324 -3.8262769    Max(min follow-up, event cut) 74.72114   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6      96 -0.3296323 -1.6004818                 Planned duration 30.00000   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7     350 -0.3652163 -3.4084799                  Targeted events 70.83483   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8     356 -0.3756552 -3.5363241                Minimum follow-up 72.19137   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9     350 -0.3652163 -3.4084799 Max(planned duration, event cut) 70.83483   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10    356 -0.3756552 -3.5363241    Max(min follow-up, event cut) 72.19137   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11    109 -0.1492621 -0.7771483                 Planned duration 30.00000   3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12    350 -0.4749101 -4.4146001                  Targeted events 74.00109   3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13    351 -0.4803688 -4.4714020                Minimum follow-up 74.23774   3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14    350 -0.4749101 -4.4146001 Max(planned duration, event cut) 74.00109   3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15    351 -0.4803688 -4.4714020    Max(min follow-up, event cut) 74.23774   3</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># example 2</span></span></span>
 <span class="r-in"><span><span class="co"># Example with 2 tests: logrank and FH(0,1)</span></span></span>
 <span class="r-in"><span><span class="fu">sim_fixed_n</span><span class="op">(</span>nsim <span class="op">=</span> <span class="fl">1</span>,rg <span class="op">=</span> <span class="fu"><a href="https://tibble.tidyverse.org/reference/tibble.html" class="external-link">tibble</a></span><span class="op">(</span>rho <span class="op">=</span> <span class="fl">0</span>, gamma <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    Events        lnhr rho gamma          Z        V1        V2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1     110 -0.05551195   0     0 -0.2907744 1.0000000 0.8354691</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2     110 -0.05551195   0     1 -1.3504712 0.8354691 1.0000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3     350 -0.34232549   0     0 -3.1806962 1.0000000 0.8548646</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4     350 -0.34232549   0     1 -3.8891407 0.8548646 1.0000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5     356 -0.33721499   0     0 -3.1569986 1.0000000 0.8569872</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6     356 -0.33721499   0     1 -3.8803501 0.8569872 1.0000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7     350 -0.34232549   0     0 -3.1806962 1.0000000 0.8548646</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8     350 -0.34232549   0     1 -3.8891407 0.8548646 1.0000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9     356 -0.33721499   0     0 -3.1569986 1.0000000 0.8569872</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10    356 -0.33721499   0     1 -3.8803501 0.8569872 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>    Events       lnhr rho gamma         Z        V1        V2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1      85 -0.6261978   0     0 -2.823224 1.0000000 0.8335859</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2      85 -0.6261978   0     1 -3.075516 0.8335859 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3     350 -0.4601399   0     0 -4.282715 1.0000000 0.8507610</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4     350 -0.4601399   0     1 -4.331943 0.8507610 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5     339 -0.4597183   0     0 -4.210763 1.0000000 0.8503213</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6     339 -0.4597183   0     1 -4.283076 0.8503213 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7     350 -0.4601399   0     0 -4.282715 1.0000000 0.8507610</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8     350 -0.4601399   0     1 -4.331943 0.8507610 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9     350 -0.4601399   0     0 -4.282715 1.0000000 0.8507610</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10    350 -0.4601399   0     1 -4.331943 0.8507610 1.0000000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                                 cut Duration Sim</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 1                  Planned duration 30.00000   1</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 2                  Planned duration 30.00000   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3                   Targeted events 69.25805   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4                   Targeted events 69.25805   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5                 Minimum follow-up 71.51890   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6                 Minimum follow-up 71.51890   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7  Max(planned duration, event cut) 69.25805   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Max(planned duration, event cut) 69.25805   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9     Max(min follow-up, event cut) 71.51890   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10    Max(min follow-up, event cut) 71.51890   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3                   Targeted events 75.28396   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                   Targeted events 75.28396   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                 Minimum follow-up 73.71035   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6                 Minimum follow-up 73.71035   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  Max(planned duration, event cut) 75.28396   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Max(planned duration, event cut) 75.28396   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9     Max(min follow-up, event cut) 75.28396   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10    Max(min follow-up, event cut) 75.28396   1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># example 3</span></span></span>
 <span class="r-in"><span><span class="co"># Power by test</span></span></span>
@@ -219,10 +219,10 @@ If multiple Fleming-Harrington tests are specified in <code>rg</code>, then colu
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># Groups:   cut, rho [2]</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   cut                             rho gamma `mean(Z &lt;= qnorm(0.025))`</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                         <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>                     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">1</span> Max(min follow-up, event cut)     0     0                      0.94</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">2</span> Max(min follow-up, event cut)     0     1                      0.97</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">3</span> Targeted events                   0     0                      0.94</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">4</span> Targeted events                   0     1                      0.97</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">1</span> Max(min follow-up, event cut)     0     0                      0.93</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">2</span> Max(min follow-up, event cut)     0     1                      0.93</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">3</span> Targeted events                   0     0                      0.92</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">4</span> Targeted events                   0     1                      0.91</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># MaxCombo power estimate for cutoff at max of targeted events, minimum follow-up</span></span></span>
 <span class="r-in"><span><span class="va">p</span> <span class="op">&lt;-</span> <span class="va">xx</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span></span></span>
@@ -232,7 +232,7 @@ If multiple Fleming-Harrington tests are specified in <code>rg</code>, then colu
 <span class="r-in"><span>  <span class="fu"><a href="https://rdrr.io/r/base/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="op">)</span></span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean</a></span><span class="op">(</span><span class="va">p</span> <span class="op">&lt;</span> <span class="fl">.025</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.98</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.93</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># MaxCombo estimate for targeted events cutoff</span></span></span>
 <span class="r-in"><span><span class="va">p</span> <span class="op">&lt;-</span> <span class="va">xx</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span></span></span>
@@ -242,7 +242,7 @@ If multiple Fleming-Harrington tests are specified in <code>rg</code>, then colu
 <span class="r-in"><span>  <span class="fu"><a href="https://rdrr.io/r/base/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="op">)</span></span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean</a></span><span class="op">(</span><span class="va">p</span> <span class="op">&lt;</span> <span class="fl">.025</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.95</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.92</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># example 3</span></span></span>
 <span class="r-in"><span><span class="co"># Use two cores</span></span></span>

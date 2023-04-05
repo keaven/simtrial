@@ -111,15 +111,15 @@ compute p-values for multiple simulations.</p></dd>
 <span class="r-in"><span>                        gamma <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">1</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">x</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   Events       lnhr rho gamma         Z        V1        V2        V3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1    361 -0.2344623   0     0 -2.219465 1.0000000 0.8527068 0.9339102</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2    361 -0.2344623   0     1 -2.934652 0.8527068 1.0000000 0.9231812</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3    361 -0.2344623   1     1 -2.811619 0.9339102 0.9231812 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1    364 -0.3923855   0     0 -3.723673 1.0000000 0.8524737 0.9338600</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2    364 -0.3923855   0     1 -4.206424 0.8524737 1.0000000 0.9211128</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3    364 -0.3923855   1     1 -4.084586 0.9338600 0.9211128 1.0000000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                             cut Duration Sim</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1 Max(min follow-up, event cut) 73.98111   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2 Max(min follow-up, event cut) 73.98111   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3 Max(min follow-up, event cut) 73.98111   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 Max(min follow-up, event cut) 75.84674   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2 Max(min follow-up, event cut) 75.84674   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3 Max(min follow-up, event cut) 75.84674   1</span>
 <span class="r-in"><span><span class="fu">pvalue_maxcombo</span><span class="op">(</span><span class="va">x</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.003135715</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 1.449291e-05</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># example 2</span></span></span>
 <span class="r-in"><span><span class="co"># Only use cuts for events, events + min follow-up</span></span></span>
@@ -129,23 +129,23 @@ compute p-values for multiple simulations.</p></dd>
 <span class="r-in"><span>                         gamma <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">1</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">xx</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   Events       lnhr rho gamma         Z        V1        V2        V3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1    363 -0.2852999   0     0 -2.705334 1.0000000 0.8533813 0.9340923</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2    363 -0.2852999   0     1 -2.761551 0.8533813 1.0000000 0.9253657</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3    363 -0.2852999   1     1 -2.992357 0.9340923 0.9253657 1.0000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4    350 -0.3116996   0     0 -2.899521 1.0000000 0.8551646 0.9323653</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5    350 -0.3116996   0     1 -3.041445 0.8551646 1.0000000 0.9401348</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6    350 -0.3116996   1     1 -3.067445 0.9323653 0.9401348 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1    362 -0.4077510   0     0 -3.858415 1.0000000 0.8524613 0.9332101</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2    362 -0.4077510   0     1 -3.934200 0.8524613 1.0000000 0.9246030</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3    362 -0.4077510   1     1 -3.772875 0.9332101 0.9246030 1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4    374 -0.3225333   0     0 -3.099802 1.0000000 0.8552598 0.9352035</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5    374 -0.3225333   0     1 -3.234351 0.8552598 1.0000000 0.9243913</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6    374 -0.3225333   1     1 -3.494587 0.9352035 0.9243913 1.0000000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                             cut Duration Sim</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1 Max(min follow-up, event cut) 73.10282   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2 Max(min follow-up, event cut) 73.10282   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3 Max(min follow-up, event cut) 73.10282   1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4 Max(min follow-up, event cut) 75.73775   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5 Max(min follow-up, event cut) 75.73775   2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6 Max(min follow-up, event cut) 75.73775   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 Max(min follow-up, event cut) 70.91844   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2 Max(min follow-up, event cut) 70.91844   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3 Max(min follow-up, event cut) 70.91844   1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4 Max(min follow-up, event cut) 74.58979   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5 Max(min follow-up, event cut) 74.58979   2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6 Max(min follow-up, event cut) 74.58979   2</span>
 <span class="r-in"><span><span class="co"># MaxCombo power estimate for cutoff at max of targeted events, minimum follow-up</span></span></span>
 <span class="r-in"><span><span class="va">p</span> <span class="op">&lt;-</span> <span class="va">xx</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/group_by.html" class="external-link">group_by</a></span><span class="op">(</span><span class="va">Sim</span><span class="op">)</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/group_map.html" class="external-link">group_map</a></span><span class="op">(</span><span class="va">pvalue_maxcombo</span><span class="op">)</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean</a></span><span class="op">(</span><span class="va">p</span> <span class="op">&lt;</span> <span class="fl">.025</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.96</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0.98</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>
