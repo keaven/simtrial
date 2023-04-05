@@ -1,0 +1,13 @@
+pandoc: 2.19.2
+pkgdown: 2.0.7
+pkgdown_sha: ~
+articles:
+  arbitraryhazard: arbitraryhazard.html
+  modestWLRTVignette: modestWLRTVignette.html
+  pvalue_maxcomboVignette: pvalue_maxcomboVignette.html
+  simtrialroutines: simtrialroutines.html
+last_built: 2023-04-05T13:38Z
+urls:
+  reference: https://merck.github.io/simtrial/reference
+  article: https://merck.github.io/simtrial/articles
+
